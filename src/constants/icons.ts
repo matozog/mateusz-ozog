@@ -70,6 +70,46 @@ const WebpackTech: ITechnology = {
   label: 'Webpack',
 };
 
+const ReactHookFormTech: ITechnology = {
+  icon: 'thesvg-color:react-hook-form',
+  label: 'React Hook Form',
+};
+
+const TanStackTableTech: ITechnology = {
+  icon: 'devicon:tanstack',
+  label: 'TanStack Table',
+};
+
+const TailwindTech: ITechnology = {
+  icon: 'logos:tailwindcss-icon',
+  label: 'Tailwind CSS',
+};
+
+const StorybookTech: ITechnology = {
+  icon: 'logos:storybook-icon',
+  label: 'Storybook',
+};
+
+const HibernateTech: ITechnology = {
+  icon: 'logos:hibernate',
+  label: 'Hibernate',
+};
+
+const PostgreSQLTech: ITechnology = {
+  icon: 'logos:postgresql',
+  label: 'PostgreSQL',
+};
+
+const RabbitMQTech: ITechnology = {
+  icon: 'logos:rabbitmq-icon',
+  label: 'RabbitMQ',
+};
+
+const DDDTech: ITechnology = {
+  icon: 'mdi:hexagon-multiple-outline',
+  label: 'DDD',
+};
+
 export const FETechStack: ITechnology[] = [
   ReactTech,
   HTMLTech,
@@ -95,4 +135,12 @@ export {
   JavaTech,
   SpringBootTech,
   WebpackTech,
+  ReactHookFormTech,
+  TanStackTableTech,
+  TailwindTech,
+  StorybookTech,
+  HibernateTech,
+  PostgreSQLTech,
+  RabbitMQTech,
+  DDDTech,
 };

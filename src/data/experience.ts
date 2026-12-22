@@ -1,9 +1,17 @@
 import {
   BootstrapTech,
+  DDDTech,
   FETechStack,
+  HibernateTech,
   JavaTech,
   JenkinsTech,
+  PostgreSQLTech,
+  RabbitMQTech,
+  ReactHookFormTech,
   SpringBootTech,
+  StorybookTech,
+  TailwindTech,
+  TanStackTableTech,
   ViteTech,
   WebComponentTech,
   WebpackTech,
@@ -16,6 +24,27 @@ export const FRONTEND_CAREER_START = new Date(2020, 2); // 03.2020
 export const BACKEND_CAREER_START = new Date(2023, 9); // 10.2023
 
 export const workExperienceData: IWorkExperience[] = [
+  {
+    company: 'Strong Soft',
+    position: 'Fullstack Developer',
+    responsibilities:
+      'Developing medipakiet.pl, a medical-package sales platform, together with its CRM and customer portal. Delivering features end to end: designing domain models following DDD, building Spring Boot services with Hibernate and PostgreSQL, and integrating modules asynchronously through RabbitMQ. On the frontend, creating React views with complex forms (React Hook Form) and data tables (TanStack Table), styled with Tailwind CSS, and documenting reusable UI components in Storybook.',
+    date: '06.2026 - present',
+    technologies: [
+      ...FETechStack,
+      ReactHookFormTech,
+      TanStackTableTech,
+      TailwindTech,
+      StorybookTech,
+      ViteTech,
+      JavaTech,
+      SpringBootTech,
+      HibernateTech,
+      PostgreSQLTech,
+      RabbitMQTech,
+      DDDTech,
+    ],
+  },
   {
     company: 'PIT-RADWAR',
     position: 'Software Engineer',
