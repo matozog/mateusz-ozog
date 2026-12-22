@@ -23,4 +23,6 @@ export interface IProject {
   title: string;
   linkToGithub: string;
   linkToWebpage: string;
+  // Shown on the card when the page is password protected
+  password?: string;
 }
