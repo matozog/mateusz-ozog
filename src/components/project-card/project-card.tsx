@@ -32,6 +32,14 @@ const ProjectCard: FC<IProjectCardProps> = ({ projectCard }) => {
         >
           {projectCard.title}
         </Typography>
+        {projectCard.password && (
+          <Typography className="font-[Ubuntu] text-center mb-4 text-lg">
+            Password to enter the page:{' '}
+            <span className="font-bold text-main-green">
+              {projectCard.password}
+            </span>
+          </Typography>
+        )}
         <div className="h-full">
           <iframe
             src={projectCard.linkToWebpage}

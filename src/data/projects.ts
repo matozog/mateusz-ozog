@@ -6,4 +6,10 @@ export const projects: IProject[] = [
     linkToGithub: 'https://github.com/matozog/code-snippets-manager-fe',
     linkToWebpage: 'https://matozog.github.io/code-snippets-manager-fe/#/',
   },
+  {
+    title: 'Event page',
+    linkToGithub: 'https://github.com/matozog/wedding-page',
+    linkToWebpage: 'https://em.ozogowie.pl',
+    password: 'REKRUTACJA',
+  },
 ];
